@@ -44,11 +44,14 @@
     var sector = String(data.get("sector") || "").trim();
     var message = String(data.get("message") || "").trim();
 
+    var label = function (attr, fallback) {
+      return form.getAttribute(attr) || fallback;
+    };
     var lines = [
-      "Name: " + name,
-      "Organization: " + organization,
-      "Role: " + (role || "Not given"),
-      "Sector: " + sector,
+      label("data-label-name", "Name") + ": " + name,
+      label("data-label-organization", "Organization") + ": " + organization,
+      label("data-label-role", "Role") + ": " + (role || label("data-label-role-empty", "Not given")),
+      label("data-label-sector", "Sector") + ": " + sector,
       "",
       message
     ];
@@ -60,8 +63,15 @@
       encodeURIComponent(lines.join("\n"));
 
     if (status) {
-      status.textContent =
-        "Opening your email application, addressed to info@aionium.eu.";
+      var address = document.createElement("span");
+      address.className = "notranslate";
+      address.translate = false;
+      address.textContent = "info@aionium.eu";
+      status.replaceChildren(
+        document.createTextNode(label("data-status-before", "Opening your email application, addressed to ")),
+        address,
+        document.createTextNode(label("data-status-after", "."))
+      );
     }
     window.location.href = href;
   });

@@ -262,6 +262,12 @@ p {
   text-transform: uppercase;
 }
 
+@media (max-width: 380px) {
+  .wordmark {
+    display: none;
+  }
+}
+
 .nav-check {
   position: absolute;
   width: 1px;
@@ -273,8 +279,42 @@ p {
   border: 0;
 }
 
-.nav-toggle {
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 2px;
   margin-left: auto;
+  flex: none;
+}
+
+.lang-switch a {
+  color: var(--muted);
+  text-decoration: none;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  padding: 8px 7px;
+  border-radius: 999px;
+}
+
+.lang-switch a:hover {
+  color: var(--ink);
+}
+
+.lang-switch a[aria-current="page"] {
+  color: var(--green-deep);
+  background: var(--green);
+}
+
+.lang-switch a[aria-current="page"]:hover {
+  color: var(--green-deep);
+}
+
+.nav-toggle {
+  margin-left: 4px;
+  flex: none;
   width: 44px;
   height: 44px;
   display: inline-flex;
@@ -343,7 +383,7 @@ p {
   color: var(--green-deep) !important;
 }
 
-@media (max-width: 959px) {
+@media (max-width: 1079px) {
   .site-nav {
     display: none;
     position: absolute;
@@ -376,7 +416,7 @@ section[id] {
   scroll-margin-top: 18px;
 }
 
-@media (min-width: 960px) {
+@media (min-width: 1080px) {
   .nav-check,
   .nav-toggle {
     display: none;
@@ -385,8 +425,9 @@ section[id] {
   .site-nav {
     display: flex;
     align-items: center;
-    gap: 1.35rem;
-    margin-left: auto;
+    flex: none;
+    gap: 1.05rem;
+    margin-left: 0.75rem;
   }
 
   .site-nav a {

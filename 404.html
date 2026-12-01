@@ -3,57 +3,63 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Page not found — Aionium</title>
+    <script src="js/lang.js"></script>
+    <title translate="no">Page not found — Aionium</title>
     <meta name="robots" content="noindex">
     <meta name="theme-color" content="#07060c">
     <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?v=lang">
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="brand" href="index.html">
+        <a class="brand" href="/">
           <span class="mark-plate">
             <img src="assets/logo-mark.svg" alt="" width="200" height="200">
           </span>
-          <span class="wordmark">Aionium</span>
+          <span class="wordmark notranslate" translate="no">Aionium</span>
         </a>
+        <nav class="lang-switch notranslate" translate="no" aria-label="Language">
+          <a href="/404.html" hreflang="en" lang="en" aria-current="page">EN<span class="visually-hidden">, English</span></a>
+          <a href="/es/404.html" hreflang="es" lang="es">ES<span class="visually-hidden">, español</span></a>
+          <a href="/ca/404.html" hreflang="ca" lang="ca">CA<span class="visually-hidden">, català</span></a>
+        </nav>
         <input class="nav-check" type="checkbox" id="nav-toggle" aria-controls="site-nav" aria-expanded="false">
         <label class="nav-toggle" for="nav-toggle">
           <span class="bars" aria-hidden="true"><span></span><span></span></span>
           <span class="visually-hidden">Menu</span>
         </label>
         <nav class="site-nav" id="site-nav" aria-label="Primary">
-          <a href="index.html#platform">Platform</a>
-          <a href="index.html#method">Method</a>
-          <a href="index.html#sectors">Sectors</a>
-          <a href="index.html#deployments">Deployments</a>
-          <a href="index.html#founder">Founder</a>
-          <a class="nav-cta" href="index.html#contact">Contact</a>
+          <a href="/#platform">Platform</a>
+          <a href="/#method">Method</a>
+          <a href="/#sectors">Sectors</a>
+          <a href="/#deployments">Deployments</a>
+          <a href="/#founder">Founder</a>
+          <a class="nav-cta" href="/#contact">Contact</a>
         </nav>
       </div>
     </header>
     <main id="content" class="missing wrap">
       <p class="kicker">404</p>
       <h1>This address is not on the map.</h1>
-      <p class="lede">The page you requested is not part of the Aionium site.</p>
+      <p class="lede">The page you requested is not part of the <span class="notranslate" translate="no">Aionium</span> site.</p>
       <div class="actions">
-        <a class="button button-primary" href="index.html">Back to Aionium</a>
-        <a class="button button-secondary" href="mailto:info@aionium.eu">info@aionium.eu</a>
+        <a class="button button-primary" href="/"><span>Back to <span class="notranslate" translate="no">Aionium</span></span></a>
+        <a class="button button-secondary notranslate" translate="no" href="mailto:info@aionium.eu">info@aionium.eu</a>
       </div>
     </main>
     <footer class="site-footer">
       <div class="wrap footer-grid">
-        <a class="brand" href="index.html">
+        <a class="brand" href="/">
           <span class="mark-plate">
             <img src="assets/logo-mark.svg" alt="" width="200" height="200">
           </span>
-          <span class="wordmark">Aionium</span>
+          <span class="wordmark notranslate" translate="no">Aionium</span>
         </a>
         <div class="footer-meta">
-          <p><a class="mail" href="mailto:info@aionium.eu">info@aionium.eu</a></p>
-          <p>© <span id="year">2026</span> Aionium</p>
+          <p><a class="mail notranslate" translate="no" href="mailto:info@aionium.eu">info@aionium.eu</a></p>
+          <p>© <span id="year">2026</span> <span class="notranslate" translate="no">Aionium</span></p>
         </div>
       </div>
     </footer>
