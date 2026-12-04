@@ -63,18 +63,21 @@
 }
 
 :root {
-  --bg: #07060c;
-  --bg-raise: #0e0c14;
-  --ink: #f4f1f8;
-  --body: #d4cedf;
-  --muted: #b7b1c6;
-  --line: rgba(244, 241, 248, 0.14);
-  --line-strong: rgba(244, 241, 248, 0.28);
-  --green: #3eea9a;
-  --green-deep: #07140e;
+  --bg: #f6f5f2;
+  --bg-raise: #ffffff;
+  --ink: #1c1422;
+  --body: #3e3646;
+  --muted: #625b6c;
+  --quiet: #6a6176;
+  --line: rgba(28, 20, 34, 0.1);
+  --line-strong: rgba(28, 20, 34, 0.22);
+  --green: #157a4a;
+  --green-deep: #f4fbf7;
+  --green-hover: #0f633c;
+  --plum: #341636;
   --header: 76px;
   --wrap: 1120px;
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 *,
@@ -91,8 +94,8 @@ body {
   margin: 0;
   overflow-x: clip;
   background:
-    radial-gradient(900px 520px at 88% -10%, rgba(62, 234, 154, 0.09), transparent 60%),
-    radial-gradient(700px 480px at -10% 20%, rgba(90, 40, 140, 0.18), transparent 55%),
+    radial-gradient(900px 520px at 88% -10%, rgba(47, 154, 104, 0.12), transparent 62%),
+    radial-gradient(720px 480px at -8% 18%, rgba(52, 22, 54, 0.07), transparent 58%),
     var(--bg);
   color: var(--body);
   font-family: "Outfit", "Segoe UI", sans-serif;
@@ -127,8 +130,8 @@ a:hover {
 }
 
 ::selection {
-  background: var(--green);
-  color: var(--green-deep);
+  background: #c9efd9;
+  color: var(--ink);
 }
 
 h1,
@@ -200,7 +203,7 @@ p {
   height: 7px;
   border-radius: 50%;
   background: var(--green);
-  box-shadow: 0 0 12px rgba(62, 234, 154, 0.8);
+  box-shadow: 0 0 0 3px rgba(21, 122, 74, 0.14);
   flex: none;
 }
 
@@ -209,7 +212,7 @@ p {
   inset: 0 0 auto 0;
   z-index: 30;
   height: var(--header);
-  background: rgba(7, 6, 12, 0.78);
+  background: rgba(246, 245, 242, 0.88);
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(18px);
 }
@@ -225,7 +228,7 @@ p {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 4px;
   color: var(--ink);
   text-decoration: none;
   min-width: 0;
@@ -238,20 +241,14 @@ p {
 .mark-plate {
   width: 40px;
   height: 40px;
-  border-radius: 50%;
   display: grid;
   place-items: center;
   flex: none;
-  background:
-    radial-gradient(circle at 50% 42%, #f7fbf8 0%, #e7f3ea 46%, #d3e6da 100%);
-  box-shadow:
-    0 0 0 1px rgba(62, 234, 154, 0.45),
-    0 0 16px rgba(62, 234, 154, 0.2);
 }
 
 .mark-plate img {
-  width: 32px;
-  height: 32px;
+  width: 40px;
+  height: 40px;
 }
 
 .wordmark {
@@ -379,7 +376,7 @@ p {
 }
 
 .nav-cta:hover {
-  background: #67f0b2;
+  background: var(--green-hover);
   color: var(--green-deep) !important;
 }
 
@@ -391,7 +388,7 @@ p {
     left: calc(50% - 50vw);
     right: calc(50% - 50vw);
     padding: 8px 22px 22px;
-    background: rgba(7, 6, 12, 0.97);
+    background: rgba(246, 245, 242, 0.98);
     border-bottom: 1px solid var(--line);
     flex-direction: column;
   }
@@ -462,7 +459,7 @@ section[id] {
   display: block;
   margin-top: 0.12em;
   font-weight: 400;
-  color: #c4bed2;
+  color: var(--quiet);
 }
 
 .lede {
@@ -500,7 +497,7 @@ section[id] {
 }
 
 .button-primary:hover {
-  background: #6af3b4;
+  background: var(--green-hover);
   color: var(--green-deep);
 }
 
@@ -531,11 +528,6 @@ section[id] {
   place-items: center;
   position: relative;
   z-index: 1;
-  background:
-    radial-gradient(circle at 50% 42%, #f7fbf8 0%, #e8f4eb 42%, #d5e7dc 78%, #c9ddd2 100%);
-  box-shadow:
-    0 0 0 1px rgba(62, 234, 154, 0.35),
-    0 18px 70px rgba(62, 234, 154, 0.14);
 }
 
 .hero-flower {
@@ -550,7 +542,7 @@ section[id] {
   top: 46%;
   left: 50%;
   transform: translate(-50%, -50%);
-  background: radial-gradient(circle, rgba(62, 234, 154, 0.28), rgba(62, 234, 154, 0) 68%);
+  background: none;
   filter: blur(6px);
   pointer-events: none;
 }
@@ -560,7 +552,7 @@ section[id] {
   top: 46%;
   left: 50%;
   border-radius: 50%;
-  border: 1px solid rgba(244, 241, 248, 0.16);
+  border: 1px solid rgba(52, 22, 54, 0.16);
   transform: translate(-50%, -50%);
   pointer-events: none;
 }
@@ -574,7 +566,7 @@ section[id] {
   width: min(390px, 94vw);
   aspect-ratio: 1;
   border-style: dashed;
-  border-color: rgba(62, 234, 154, 0.28);
+  border-color: rgba(21, 122, 74, 0.45);
   animation: spin 90s linear infinite;
 }
 
@@ -606,7 +598,7 @@ section[id] {
 }
 
 .readout div {
-  background: rgba(7, 6, 12, 0.72);
+  background: var(--bg-raise);
   padding: 16px 16px 18px;
 }
 
@@ -678,8 +670,8 @@ section[id] {
   display: grid;
   place-items: center;
   color: var(--green);
-  border: 1px solid rgba(62, 234, 154, 0.4);
-  background: rgba(62, 234, 154, 0.06);
+  border: 1px solid rgba(21, 122, 74, 0.32);
+  background: rgba(21, 122, 74, 0.08);
 }
 
 .case-icon svg {
@@ -739,11 +731,11 @@ section[id] {
 .flow {
   margin: 0 0 36px;
   padding: 18px 18px 16px;
-  border: 1px solid rgba(62, 234, 154, 0.32);
+  border: 1px solid rgba(21, 122, 74, 0.28);
   border-radius: 18px;
   background:
-    radial-gradient(520px 160px at 50% 0%, rgba(62, 234, 154, 0.1), transparent 70%),
-    rgba(255, 255, 255, 0.02);
+    radial-gradient(520px 160px at 50% 0%, rgba(21, 122, 74, 0.08), transparent 70%),
+    var(--bg-raise);
 }
 
 .flow-label {
@@ -776,8 +768,8 @@ section[id] {
   place-items: center;
   flex: none;
   color: var(--ink);
-  background: rgba(7, 6, 12, 0.72);
-  border: 1px solid rgba(62, 234, 154, 0.4);
+  background: var(--bg-raise);
+  border: 1px solid rgba(21, 122, 74, 0.35);
 }
 
 .flow-icon svg {
@@ -801,7 +793,7 @@ section[id] {
   width: 2px;
   height: 22px;
   margin-left: 23px;
-  background: rgba(244, 241, 248, 0.16);
+  background: rgba(28, 20, 34, 0.16);
 }
 
 .packet {
@@ -937,7 +929,7 @@ p.index-num {
 }
 
 .mail:hover {
-  color: #8ff7c8;
+  color: var(--green-hover);
 }
 
 .form {
@@ -1164,8 +1156,8 @@ p.index-num {
     background: linear-gradient(
       90deg,
       transparent,
-      rgba(62, 234, 154, 0.85) 8%,
-      rgba(62, 234, 154, 0.85) 92%,
+      rgba(21, 122, 74, 0.7) 8%,
+      rgba(21, 122, 74, 0.7) 92%,
       transparent
     );
   }
@@ -1193,15 +1185,15 @@ p.index-num {
   }
 
   .tier {
-    background: rgba(7, 6, 12, 0.9);
+    background: var(--bg-raise);
     padding: 28px 24px 32px;
     border-top: 0;
   }
 
   .tier:nth-child(2) {
     background:
-      linear-gradient(180deg, rgba(62, 234, 154, 0.08), transparent 46%),
-      rgba(7, 6, 12, 0.9);
+      linear-gradient(180deg, rgba(21, 122, 74, 0.08), transparent 46%),
+      var(--bg-raise);
   }
 }
 

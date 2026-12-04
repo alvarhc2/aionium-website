@@ -11,7 +11,7 @@
     <link rel="alternate" hreflang="es" href="https://aionium.eu/es/">
     <link rel="alternate" hreflang="ca" href="https://aionium.eu/ca/">
     <link rel="alternate" hreflang="x-default" href="https://aionium.eu/">
-    <meta name="theme-color" content="#07060c">
+    <meta name="theme-color" content="#f6f5f2">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Aionium">
     <meta property="og:title" content="Aionium — Inteligencia que se queda en la organización">
@@ -32,7 +32,7 @@
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     <link rel="preload" href="../fonts/sora-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/styles.css?v=lang">
+    <link rel="stylesheet" href="../css/styles.css?v=light">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -85,9 +85,9 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="wrap hero-grid">
           <div class="hero-copy">
-            <p class="kicker">Inteligencia empresarial en local</p>
-            <h1 id="hero-title">El trabajo confidencial necesita inteligencia <span class="quiet">que se quede en la organización.</span></h1>
-            <p class="lede"><span class="notranslate" translate="no">Aionium</span> es un espacio de trabajo privado de inteligencia artificial, conectado al conocimiento interno de la organización, que respeta los permisos de cada usuario y comprueba de forma matemática las verificaciones críticas, de modo que los equipos obtienen respuestas rápidas sin exponer datos sensibles ni fiarse de números no verificados.</p>
+            <p class="kicker">Verificable por diseño</p>
+            <h1 id="hero-title">Las operaciones confidenciales necesitan inteligencia verificada <span class="quiet">que se quede en la organización.</span></h1>
+            <p class="lede"><span class="notranslate" translate="no">Aionium</span> combina la extracción y el razonamiento con inteligencia artificial sobre documentos y hojas de cálculo con código de verificación auditable, y así valida los números y el cumplimiento de las reglas dentro del entorno de la organización, sin enviar registros sensibles a API externas en la nube.</p>
             <div class="actions">
               <a class="button button-primary" href="#contact">Hablar con el fundador</a>
               <a class="button button-secondary" href="#method">Ver el método</a>
@@ -133,20 +133,20 @@
         <div class="wrap">
           <dl class="readout">
             <div>
-              <dt>Ejecución local</dt>
-              <dd>Los modelos se ejecutan en hardware detrás de su cortafuegos.</dd>
+              <dt>Comprobaciones deterministas</dt>
+              <dd>Reglas en Python y SQL comprueban los números y los umbrales.</dd>
             </div>
             <div>
               <dt>Sin API externa</dt>
-              <dd>Un documento no tiene ruta hacia un servidor de terceros.</dd>
+              <dd>Los modelos se ejecutan en su perímetro, sin IA de terceros.</dd>
             </div>
             <div>
-              <dt>Acceso heredado</dt>
-              <dd>Active Directory y LDAP deciden quién puede recuperar qué.</dd>
+              <dt>Auditoría en dos fases</dt>
+              <dd>El modelo propone las reglas y sus expertos las fijan.</dd>
             </div>
             <div>
               <dt>Coste fijo</dt>
-              <dd>Una cuota cubre la plataforma, con cualquier volumen de preguntas.</dd>
+              <dd>El coste de infraestructura sigue fijo, sin sorpresas por token.</dd>
             </div>
           </dl>
         </div>
@@ -154,43 +154,39 @@
 
       <section class="section" id="constraint" aria-labelledby="constraint-title">
         <div class="wrap">
-          <p class="kicker">01 — La restricción</p>
-          <h2 id="constraint-title">Los modelos públicos son capaces. También están en otra parte.</h2>
-          <div class="prose stack">
-            <p>Un hospital, un bufete de defensa penal, un banco, una gestora de activos, un proveedor de defensa: el producto del trabajo es la materia confidencial. Historias clínicas, expedientes, carteras de clientes y documentos de operaciones quedan bajo un acuerdo de confidencialidad, un deber de auditoría o una norma de seguridad que prohíbe entregarlos a un proveedor externo. El cliente suele preguntar antes que el regulador.</p>
-            <p>Las normas siguen marcando el mínimo. El RGPD rige los datos personales. El Reglamento de IA de la UE establece multas de hasta 35 millones de euros, o el 7 % del volumen de negocios anual mundial, por prácticas prohibidas, y NIS2 cubre la resiliencia de los sistemas esenciales. Lo que no perdonan es un dato sin gobierno, un archivo filtrado o una respuesta que nadie puede rastrear.</p>
-          </div>
+          <p class="kicker">01 — La brecha</p>
+          <h2 id="constraint-title">Donde los asistentes de chat y la automatización básica se quedan cortos.</h2>
           <ul class="cases">
             <li>
               <span class="case-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/><path d="M16 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/><path d="M3 19c.4-2.6 2.4-4 5-4s4.6 1.4 5 4"/><path d="M14 15.2c1.6-.3 3.2.2 4.2 1.3.6.7.9 1.6 1 2.5"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M5 9h14M5 15h14M7.5 5.5l9 13"/></svg>
               </span>
-              <h3>Muchas suscripciones, en uso todo el día</h3>
-              <p>Una suscripción por persona se acumula, y quienes la usan todo el día suman más. Una cuota mensual fija sobre su propio hardware puede costar menos que las suscripciones más el uso adicional.</p>
+              <h3>Deriva probabilística donde la exactitud es obligatoria</h3>
+              <p>Los modelos de lenguaje generan texto verosímil, no aritmética verificable. Un redondeo sutil, una unidad que no cuadra o un recargo omitido crea una responsabilidad financiera y de auditoría real.</p>
             </li>
             <li>
               <span class="case-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M7 4h8l4 4v12H7V4Z"/><path d="M15 4v4h4"/><path d="M10 13h6M10 17h4"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M4 5h9.2a1.5 1.5 0 0 1 1.5 1.5v3.4a1.5 1.5 0 0 1-1.5 1.5H8.1L5.8 13.6V11.4H4A1.5 1.5 0 0 1 2.5 9.9V6.5A1.5 1.5 0 0 1 4 5z"/><path d="M4 16.4h3.2v3.4H4zM9.4 16.4h3.2v3.4H9.4zM14.8 16.4h3.2v3.4h-3.2z"/></svg>
               </span>
-              <h3>Una factura que sigue al volumen</h3>
-              <p>Los documentos largos, las comprobaciones repetidas y los procesos internos enviados a un servicio medido se cobran por pregunta. En su propia máquina, ese coste es el hardware y la energía.</p>
+              <h3>Las ventanas de chat no escalan al volumen operativo</h3>
+              <p>Subir hojas de cálculo a un asistente de chat sirve una vez, no para miles de facturas, albaranes o expedientes de cumplimiento, donde el uso medido se vuelve impredecible enseguida.</p>
             </li>
             <li>
               <span class="case-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 8h16M4 12h10M4 16h7"/><path d="M16 15l2 2 4-4"/></svg>
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="11" height="14" rx="2"/><path d="M14.5 12H21M17.6 8.6 21 12l-3.4 3.4"/></svg>
               </span>
-              <h3>Construir la búsqueda ustedes mismos</h3>
-              <p>Una suscripción de chat es un lugar para conversar, no una búsqueda de sus propios archivos que ya sepa quién puede ver qué. Pagar a ingenieros para construir y mantener esa capa puede costar más que una plataforma lista.</p>
+              <h3>Límites de los datos y una superficie de ataque que crece</h3>
+              <p>Enviar precios comerciales, especificaciones o registros operativos fuera de su red amplía la exposición, sobre todo cuando los ataques automatizados, impulsados por agentes, hacen más fáciles de encontrar las vulnerabilidades, aunque el proveedor prometa que no entrena con esos datos.</p>
             </li>
             <li>
               <span class="case-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.2-2.8 7.2-7 9-4.2-1.8-7-4.8-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M3.8 6.2 5.3 7.8 8.2 4.5M3.8 12 5.3 13.6 8.2 10.3M4 16.4l3.2 3.2M7.2 16.4 4 19.6M11 6.4h9M11 12.2h9M11 18h6.5"/></svg>
               </span>
-              <h3>El coste que llega después</h3>
-              <p>El ahorro no siempre es una factura más baja este mes. Es el retrabajo de seguridad, el cliente que objeta o la migración cuando el trabajo sensible ya depende de un proveedor.</p>
+              <h3>Las herramientas genéricas se atascan con las excepciones de cada empresa</h3>
+              <p>Las reglas estándar resuelven las coincidencias de rutina. Las entregas parciales, los tramos de descuento a medida y los formatos antiguos de hoja de cálculo siguen cayendo en la revisión manual.</p>
             </li>
           </ul>
-          <p class="prose cases-close"><span class="notranslate" translate="no">Aionium</span> está hecho para esa restricción. La inteligencia entra. Los documentos se quedan donde están.</p>
+          <p class="prose cases-close"><span class="notranslate" translate="no">Aionium</span> está hecho para esa brecha. La inteligencia entra. Los documentos se quedan donde están.</p>
         </div>
       </section>
 
