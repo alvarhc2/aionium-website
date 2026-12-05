@@ -563,10 +563,22 @@ section[id] {
 }
 
 .ring-b {
-  width: min(390px, 94vw);
+  width: min(420px, 94vw);
   aspect-ratio: 1;
-  border-style: dashed;
-  border-color: rgba(21, 122, 74, 0.45);
+  border: 1.25px solid transparent;
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(21, 122, 74, 0.62) 0deg 10deg,
+    transparent 10deg 15deg
+  ) border-box;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
   animation: spin 90s linear infinite;
 }
 
@@ -1111,7 +1123,7 @@ p.index-num {
   }
 
   .ring-b {
-    width: min(470px, 42vw);
+    width: min(500px, 43vw);
   }
 
   .flow-stage {
