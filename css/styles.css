@@ -521,7 +521,7 @@ section[id] {
 }
 
 .hero-plate {
-  width: min(280px, 68vw);
+  width: min(252px, 62vw);
   aspect-ratio: 1;
   border-radius: 50%;
   display: grid;
@@ -537,7 +537,7 @@ section[id] {
 
 .glow {
   position: absolute;
-  width: min(380px, 90vw);
+  width: min(342px, 82vw);
   aspect-ratio: 1;
   top: 46%;
   left: 50%;
@@ -558,14 +558,14 @@ section[id] {
 }
 
 .ring-a {
-  width: min(330px, 80vw);
+  width: min(278px, 64vw);
   aspect-ratio: 1;
 }
 
 .ring-b {
-  width: min(420px, 94vw);
+  width: min(328px, 76vw);
   aspect-ratio: 1;
-  border: 1.25px solid transparent;
+  border: 1px solid transparent;
   background: repeating-conic-gradient(
     from 0deg,
     rgba(21, 122, 74, 0.62) 0deg 10deg,
@@ -579,7 +579,7 @@ section[id] {
     linear-gradient(#fff 0 0) content-box,
     linear-gradient(#fff 0 0);
   mask-composite: exclude;
-  animation: spin 90s linear infinite;
+  animation: spin 48s linear infinite;
 }
 
 .mark-caption {
@@ -794,7 +794,92 @@ section[id] {
   stroke-linejoin: round;
 }
 
-.flow-node span:last-child {
+.flow-docs {
+  display: flex;
+  align-items: center;
+}
+
+.flow-icon-doc {
+  width: 40px;
+  height: 40px;
+  margin-left: -10px;
+}
+
+.flow-icon-doc:first-child {
+  margin-left: 0;
+}
+
+.flow-icon-doc:nth-child(2) {
+  position: relative;
+  z-index: 1;
+}
+
+.flow-icon-doc:nth-child(3) {
+  position: relative;
+  z-index: 2;
+}
+
+.flow-icon-doc svg {
+  width: 18px;
+  height: 18px;
+}
+
+.flow-step {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.flow-knowledge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 4px 0 0 12px;
+  padding: 8px 12px 8px 8px;
+  border: 1px dashed rgba(21, 122, 74, 0.4);
+  border-radius: 14px;
+  background: rgba(21, 122, 74, 0.05);
+}
+
+.flow-knowledge-link {
+  display: none;
+}
+
+.flow-icon-knowledge {
+  width: 36px;
+  height: 36px;
+}
+
+.flow-icon-knowledge svg {
+  width: 17px;
+  height: 17px;
+}
+
+.flow-knowledge-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.flow-knowledge-title {
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.flow-knowledge-meta {
+  color: var(--green);
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.flow-node > span:last-child {
   color: var(--ink);
   font-size: 0.92rem;
   font-weight: 500;
@@ -1115,15 +1200,15 @@ p.index-num {
   }
 
   .hero-plate {
-    width: min(340px, 32vw);
+    width: min(306px, 29vw);
   }
 
   .ring-a {
-    width: min(400px, 36vw);
+    width: min(338px, 30vw);
   }
 
   .ring-b {
-    width: min(500px, 43vw);
+    width: min(400px, 35vw);
   }
 
   .flow-stage {
@@ -1137,6 +1222,43 @@ p.index-num {
     gap: 10px;
     width: 96px;
     text-align: center;
+  }
+
+  .flow-node-docs {
+    width: 118px;
+  }
+
+  .flow-docs {
+    justify-content: center;
+  }
+
+  .flow-step {
+    align-items: center;
+    width: 148px;
+  }
+
+  .flow-step .flow-node {
+    width: auto;
+  }
+
+  .flow-knowledge {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin: 14px 0 0;
+    padding: 10px 8px 8px;
+    text-align: center;
+  }
+
+  .flow-knowledge-link {
+    display: block;
+    position: absolute;
+    width: 0;
+    height: 0;
+  }
+
+  .flow-knowledge-copy {
+    align-items: center;
   }
 
   .flow-link {
