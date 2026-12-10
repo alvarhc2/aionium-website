@@ -32,7 +32,7 @@
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     <link rel="preload" href="../fonts/sora-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/styles.css?v=flow2">
+    <link rel="stylesheet" href="../css/styles.css?v=deploy1">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -285,20 +285,20 @@
           <h2 id="sectors-title">Fet per a la verificació operativa d'alta fricció.</h2>
           <div class="sectors">
             <article class="sector">
-              <h3>Conciliació multidocument i amb ERP</h3>
-              <p>Factures de proveïdor cotejades amb comandes de compra, albarans i tarifes. Les conversions d'unitat, els enviaments parcials, els arrodoniments fiscals i les excepcions de preu es marquen automàticament.</p>
+              <h3>Conciliació financera i operativa</h3>
+              <p>Factures, extractes, comandes o tarifes cotejats amb dades de referència i regles de preus—marcant automàticament discrepàncies d'unitat, errors d'arrodoniment i condicions excepcionals.</p>
             </article>
             <article class="sector">
               <h3>Auditoria de full de càlcul a sistema</h3>
-              <p>Fulls de càlcul de socis o transportistes, exportacions antigues i taules internes de SQL o ERP—sense el copiar i enganxar manual entre ells.</p>
+              <p>Fulls de càlcul de socis o clients, exportacions antigues i registres interns de base de dades o ERP conciliats amb una cadència repetible—sense el copiar i enganxar manual entre ells.</p>
             </article>
             <article class="sector">
-              <h3>Comprovacions de contracte, especificació i compliment</h3>
-              <p>Certificats de proveïdor, especificacions tècniques i condicions de compra mesurats davant de llindars ferms de l'empresa o de la normativa, abans de l'aprovació.</p>
+              <h3>Compliment de contracte, especificació i política</h3>
+              <p>Acords, especificacions tècniques i registres de política o de proveïdor cotejats davant de regles internes fermes i llindars regulatoris, abans de la signatura.</p>
             </article>
             <article class="sector">
-              <h3>Pipelines de dades d'alt volum a mida</h3>
-              <p>Revisions d'alt volum que superen la comprovació manual o els scripts mesurats per API, executades com un pipeline local autocontingut sobre els formats interns.</p>
+              <h3>Informes periòdics i preparació d'auditories</h3>
+              <p>Informes periòdics, packs de tancament i lliurables per a clients o de compliment verificats línia a línia davant de les fonts subjacents—deixant un rastre d'auditoria clar per a la revisió.</p>
             </article>
           </div>
         </div>
@@ -307,26 +307,41 @@
       <section class="section" id="deployments" aria-labelledby="deployments-title">
         <div class="wrap">
           <p class="kicker">04 — Desplegaments</p>
-          <h2 id="deployments-title">A la mida de l'edifici.</h2>
-          <p class="prose">La plataforma s'especifica segons els documents que custodia i el nombre de persones que hi treballen, i s'instal·la dins de la xarxa que ja opera.</p>
+          <h2 id="deployments-title">El perímetre d'aïllament és seu.</h2>
+          <p class="prose">El mateix motor de verificació s'executa allà on ho exigeixin la seguretat i el compliment—sense trucades a proveïdors externs d'IA.</p>
           <div class="tiers">
             <article class="tier">
               <p class="tier-meta">Nivell 1</p>
-              <h3>Estació de treball</h3>
-              <p>Una màquina potent per a entre una i deu persones. Revisió de contractes, extracció i recerca local.</p>
+              <h3>Local aïllat</h3>
+              <p>Maquinari dedicat darrere del tallafoc físic, sense trànsit de sortida. Dimensionat com a estació de treball, servidor local o clúster empresarial.</p>
             </article>
             <article class="tier">
               <p class="tier-meta">Nivell 2</p>
-              <h3>Servidor local</h3>
-              <p>Un servidor al seu propi rack per a entre deu i cent persones. Recuperació i feina de coneixement per a tota l'organització.</p>
+              <h3>Servidor dedicat a la UE</h3>
+              <p>Un servidor bare-metal europeu d'inquilí únic sota jurisdicció de la UE. Ràpid de posar en marxa sense allotjar maquinari a les seves instal·lacions.</p>
             </article>
             <article class="tier">
               <p class="tier-meta">Nivell 3</p>
-              <h3>Clúster empresarial</h3>
-              <p>Diversos nodes per a cent persones i més. Fluxos operatius centrals i els models locals de més grandària.</p>
+              <h3>Núvol privat (VPC)</h3>
+              <p>Dins del perímetre AWS o Azure existent, sota l'IAM i les claus de xifratge de l'organització. Models autocontinguts, sense ruta d'API externa.</p>
             </article>
           </div>
-          <p class="note">El maquinari i el programari es poden subministrar junts, sota un únic acord operatiu. La posada en marxa cobreix la integració amb el directori, l'índex inicial i la primera adaptació als seus documents.</p>
+          <ul class="cases deployment-points">
+            <li>
+              <span class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="2.8" y="6.8" width="18.4" height="10.4" rx="1.6"/><circle cx="12" cy="12" r="2.3"/><path d="M6.2 9.6v4.8M17.8 9.6v4.8"/></svg>
+              </span>
+              <h3>Un cost que es manté</h3>
+              <p>La capacitat dedicada manté el cost previsible—sense sorpreses per token a mesura que creixen el volum o la freqüència de comprovacions.</p>
+            </li>
+            <li>
+              <span class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 9.2h14v9.3H5z"/><path d="M9 9.2V7.6a3 3 0 0 1 6 0v1.6"/></svg>
+              </span>
+              <h3>Propietat de tota la pila</h3>
+              <p>Els scripts de verificació, els índexs i els registres d'auditoria continuen sent propietat de l'organització—portables i sense dependència del proveïdor.</p>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -349,7 +364,7 @@
           <div>
             <p class="kicker">06 — Contacte</p>
             <h2 id="contact-title">Expliqui'ns la forma de la restricció.</h2>
-            <p class="prose follow">El seu nom, la seva organització i un breu relat dels documents o fluxos de treball que no poden anar a un model al núvol. <span class="notranslate" translate="no">Àlvar</span> llegeix cada missatge.</p>
+            <p class="prose follow">El seu nom, la seva organització i un breu relat de la comprovació de documents o la conciliació que encara exigeix esforç manual—o que no pot anar a un model al núvol. <span class="notranslate" translate="no">Àlvar</span> llegeix cada missatge.</p>
           </div>
           <form class="form" id="contact-form" action="mailto:info@aionium.eu" method="post" enctype="text/plain" data-label-name="Nom" data-label-organization="Organització" data-label-role="Càrrec" data-label-role-empty="No indicat" data-label-sector="Sector" data-status-before="S'està obrint la seva aplicació de correu, adreçada a " data-status-after=".">
             <label class="field">
@@ -369,9 +384,10 @@
               <select id="sector" name="sector" required>
                 <option value="" selected disabled>Seleccioni un sector</option>
                 <option>Sanitat</option>
-                <option>Jurídic</option>
+                <option>Jurídic o compliment</option>
                 <option>Serveis financers</option>
-                <option>Indústria o defensa</option>
+                <option>Logística o cadena de subministrament</option>
+                <option>Fabricació, indústria o defensa</option>
                 <option>Administració pública</option>
                 <option>Soci tecnològic o de serveis</option>
                 <option>Altre</option>
@@ -379,7 +395,7 @@
             </label>
             <label class="field">
               <span>El que no pot sortir de l'edifici</span>
-              <textarea id="message" name="message" required placeholder="Els documents, sistemes o fluxos de treball que necessita mantenir a les seves instal·lacions."></textarea>
+              <textarea id="message" name="message" required placeholder="Una comprovació de documents, una conciliació o una verificació de regles que encara és manual—o que no pot anar a un núvol públic."></textarea>
             </label>
             <button class="button button-primary" type="submit"><span>Escriure a <span class="notranslate" translate="no">Aionium</span></span></button>
             <p class="form-note">Això obre la seva aplicació de correu, adreçada a <a class="mail notranslate" translate="no" href="mailto:info@aionium.eu">info@aionium.eu</a>. El lloc no emmagatzema res.</p>

@@ -32,7 +32,7 @@
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     <link rel="preload" href="../fonts/sora-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/styles.css?v=flow2">
+    <link rel="stylesheet" href="../css/styles.css?v=deploy1">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -285,20 +285,20 @@
           <h2 id="sectors-title">Hecho para la verificación operativa de alta fricción.</h2>
           <div class="sectors">
             <article class="sector">
-              <h3>Conciliación multidocumento y con ERP</h3>
-              <p>Facturas de proveedor cotejadas con pedidos de compra, albaranes y tarifas. Las conversiones de unidad, los envíos parciales, los redondeos fiscales y las excepciones de precio se marcan automáticamente.</p>
+              <h3>Conciliación financiera y operativa</h3>
+              <p>Facturas, extractos, pedidos o tarifas cotejados con datos de referencia y reglas de precios—marcando automáticamente discrepancias de unidad, errores de redondeo y condiciones excepcionales.</p>
             </article>
             <article class="sector">
               <h3>Auditoría de hoja de cálculo a sistema</h3>
-              <p>Hojas de cálculo de socios o transportistas, exportaciones antiguas y tablas internas de SQL o ERP—sin el copiar y pegar manual entre ellas.</p>
+              <p>Hojas de cálculo de socios o clientes, exportaciones antiguas y registros internos de base de datos o ERP conciliados con una cadencia repetible—sin el copiar y pegar manual entre ellos.</p>
             </article>
             <article class="sector">
-              <h3>Comprobaciones de contrato, especificación y cumplimiento</h3>
-              <p>Certificados de proveedor, especificaciones técnicas y condiciones de compra medidos frente a umbrales firmes de la empresa o de la normativa, antes de la aprobación.</p>
+              <h3>Cumplimiento de contrato, especificación y política</h3>
+              <p>Acuerdos, especificaciones técnicas y registros de política o de proveedor cotejados frente a reglas internas firmes y umbrales regulatorios, antes de la firma.</p>
             </article>
             <article class="sector">
-              <h3>Pipelines de datos de alto volumen a medida</h3>
-              <p>Revisiones de alto volumen que superan la comprobación manual o los scripts medidos por API, ejecutadas como un pipeline local autocontenido sobre los formatos internos.</p>
+              <h3>Informes periódicos y preparación de auditorías</h3>
+              <p>Informes periódicos, packs de cierre y entregables para clientes o de cumplimiento verificados línea a línea frente a las fuentes subyacentes—dejando un rastro de auditoría claro para la revisión.</p>
             </article>
           </div>
         </div>
@@ -307,26 +307,41 @@
       <section class="section" id="deployments" aria-labelledby="deployments-title">
         <div class="wrap">
           <p class="kicker">04 — Despliegues</p>
-          <h2 id="deployments-title">A la medida del edificio.</h2>
-          <p class="prose">La plataforma se especifica según los documentos que custodia y el número de personas que trabajan con ellos, y se instala dentro de la red que ya opera.</p>
+          <h2 id="deployments-title">El perímetro de aislamiento es suyo.</h2>
+          <p class="prose">El mismo motor de verificación se ejecuta donde lo exijan la seguridad y el cumplimiento—sin llamadas a proveedores externos de IA.</p>
           <div class="tiers">
             <article class="tier">
               <p class="tier-meta">Nivel 1</p>
-              <h3>Estación de trabajo</h3>
-              <p>Una máquina potente para entre una y diez personas. Revisión de contratos, extracción e investigación local.</p>
+              <h3>Local aislado</h3>
+              <p>Hardware dedicado detrás del cortafuegos físico, sin tráfico de salida. Dimensionado como estación de trabajo, servidor local o clúster empresarial.</p>
             </article>
             <article class="tier">
               <p class="tier-meta">Nivel 2</p>
-              <h3>Servidor local</h3>
-              <p>Un servidor en su propio rack para entre diez y cien personas. Recuperación y trabajo de conocimiento para toda la organización.</p>
+              <h3>Servidor dedicado en la UE</h3>
+              <p>Un servidor bare-metal europeo de inquilino único bajo jurisdicción de la UE. Rápido de poner en marcha sin alojar hardware en sus instalaciones.</p>
             </article>
             <article class="tier">
               <p class="tier-meta">Nivel 3</p>
-              <h3>Clúster empresarial</h3>
-              <p>Varios nodos para cien personas y más. Flujos operativos centrales y los modelos locales de mayor tamaño.</p>
+              <h3>Nube privada (VPC)</h3>
+              <p>Dentro del perímetro AWS o Azure existente, bajo el IAM y las claves de cifrado de la organización. Modelos autocontenidos, sin ruta de API externa.</p>
             </article>
           </div>
-          <p class="note">El hardware y el software pueden suministrarse juntos, bajo un único acuerdo operativo. La puesta en marcha cubre la integración con el directorio, el índice inicial y la primera adaptación a sus documentos.</p>
+          <ul class="cases deployment-points">
+            <li>
+              <span class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="2.8" y="6.8" width="18.4" height="10.4" rx="1.6"/><circle cx="12" cy="12" r="2.3"/><path d="M6.2 9.6v4.8M17.8 9.6v4.8"/></svg>
+              </span>
+              <h3>Un coste que se mantiene</h3>
+              <p>La capacidad dedicada mantiene el coste previsible—sin sorpresas por token a medida que crecen el volumen o la frecuencia de comprobaciones.</p>
+            </li>
+            <li>
+              <span class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 9.2h14v9.3H5z"/><path d="M9 9.2V7.6a3 3 0 0 1 6 0v1.6"/></svg>
+              </span>
+              <h3>Propiedad de toda la pila</h3>
+              <p>Los scripts de verificación, los índices y los registros de auditoría siguen siendo propiedad de la organización—portables y sin dependencia del proveedor.</p>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -349,7 +364,7 @@
           <div>
             <p class="kicker">06 — Contacto</p>
             <h2 id="contact-title">Cuéntenos la forma de la restricción.</h2>
-            <p class="prose follow">Su nombre, su organización y un breve relato de los documentos o flujos de trabajo que no pueden ir a un modelo en la nube. <span class="notranslate" translate="no">Àlvar</span> lee cada mensaje.</p>
+            <p class="prose follow">Su nombre, su organización y un breve relato de la comprobación de documentos o la conciliación que aún exige esfuerzo manual—o que no puede ir a un modelo en la nube. <span class="notranslate" translate="no">Àlvar</span> lee cada mensaje.</p>
           </div>
           <form class="form" id="contact-form" action="mailto:info@aionium.eu" method="post" enctype="text/plain" data-label-name="Nombre" data-label-organization="Organización" data-label-role="Cargo" data-label-role-empty="No indicado" data-label-sector="Sector" data-status-before="Abriendo su aplicación de correo, dirigida a " data-status-after=".">
             <label class="field">
@@ -369,9 +384,10 @@
               <select id="sector" name="sector" required>
                 <option value="" selected disabled>Seleccione un sector</option>
                 <option>Sanidad</option>
-                <option>Jurídico</option>
+                <option>Jurídico o cumplimiento</option>
                 <option>Servicios financieros</option>
-                <option>Industria o defensa</option>
+                <option>Logística o cadena de suministro</option>
+                <option>Fabricación, industria o defensa</option>
                 <option>Administración pública</option>
                 <option>Socio tecnológico o de servicios</option>
                 <option>Otro</option>
@@ -379,7 +395,7 @@
             </label>
             <label class="field">
               <span>Lo que no puede salir del edificio</span>
-              <textarea id="message" name="message" required placeholder="Los documentos, sistemas o flujos de trabajo que necesita mantener en sus instalaciones."></textarea>
+              <textarea id="message" name="message" required placeholder="Una comprobación de documentos, una conciliación o una verificación de reglas que sigue siendo manual—o que no puede ir a una nube pública."></textarea>
             </label>
             <button class="button button-primary" type="submit"><span>Escribir a <span class="notranslate" translate="no">Aionium</span></span></button>
             <p class="form-note">Esto abre su aplicación de correo, dirigida a <a class="mail notranslate" translate="no" href="mailto:info@aionium.eu">info@aionium.eu</a>. El sitio no almacena nada.</p>

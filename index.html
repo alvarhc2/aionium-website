@@ -32,7 +32,7 @@
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="preload" href="fonts/sora-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/styles.css?v=flow2">
+    <link rel="stylesheet" href="css/styles.css?v=deploy1">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -285,20 +285,20 @@
           <h2 id="sectors-title">Built for high-friction operational verification.</h2>
           <div class="sectors">
             <article class="sector">
-              <h3>Multi-way document and ERP reconciliation</h3>
-              <p>Supplier invoices checked against purchase orders, delivery receipts, and rate cards. Unit conversions, partial shipments, tax rounding, and pricing exceptions are flagged automatically.</p>
+              <h3>Financial and operational reconciliation</h3>
+              <p>Invoices, statements, orders, or fee schedules checked against reference data and pricing rules—flagging unit mismatches, rounding errors, and exception terms automatically.</p>
             </article>
             <article class="sector">
               <h3>Spreadsheet-to-system auditing</h3>
-              <p>Partner and carrier spreadsheets, legacy exports, and internal SQL or ERP tables—without the manual copy-paste between them.</p>
+              <p>Partner or client spreadsheets, legacy exports, and internal database or ERP records reconciled on a repeatable schedule—without manual copy-paste between them.</p>
             </article>
             <article class="sector">
-              <h3>Contract, spec, and compliance rule checks</h3>
-              <p>Supplier certificates, technical specifications, and procurement terms measured against hard company or regulatory thresholds before approval.</p>
+              <h3>Contract, spec, and policy compliance</h3>
+              <p>Agreements, technical specifications, and policy or supplier records checked against hard internal rules and regulatory thresholds before sign-off.</p>
             </article>
             <article class="sector">
-              <h3>Custom high-volume data pipelines</h3>
-              <p>High-volume reviews that outgrow manual checking or metered API scripts, run as a self-contained local pipeline on internal formats.</p>
+              <h3>Recurring reporting and audit preparation</h3>
+              <p>Periodic reports, close packs, and client or compliance deliverables verified line-by-line against underlying sources—leaving a clear audit trail for review.</p>
             </article>
           </div>
         </div>
@@ -307,26 +307,41 @@
       <section class="section" id="deployments" aria-labelledby="deployments-title">
         <div class="wrap">
           <p class="kicker">04 — Deployments</p>
-          <h2 id="deployments-title">Sized to the building.</h2>
-          <p class="prose">The appliance is specified for the documents you hold and the number of people who work with them, then installed inside the network you already operate.</p>
+          <h2 id="deployments-title">The isolation boundary is yours.</h2>
+          <p class="prose">The same verification engine runs wherever security and compliance require—with no calls to external AI providers.</p>
           <div class="tiers">
             <article class="tier">
               <p class="tier-meta">Tier 1</p>
-              <h3>Workstation</h3>
-              <p>A single powerful machine for one to ten people. Contract review, extraction, and local research.</p>
+              <h3>Air-gapped on-premises</h3>
+              <p>Dedicated hardware behind the physical firewall, with no external network egress. Sized as a workstation, an on-prem server, or an enterprise cluster.</p>
             </article>
             <article class="tier">
               <p class="tier-meta">Tier 2</p>
-              <h3>On-prem server</h3>
-              <p>A server in your own rack for ten to one hundred people. Organization-wide retrieval and knowledge work.</p>
+              <h3>Dedicated EU server</h3>
+              <p>A single-tenant European bare-metal server under EU jurisdiction. Fast to stand up without housing hardware on site.</p>
             </article>
             <article class="tier">
               <p class="tier-meta">Tier 3</p>
-              <h3>Enterprise cluster</h3>
-              <p>Multiple nodes for a hundred people and beyond. Core operational workflows and the largest local models.</p>
+              <h3>Private cloud (VPC)</h3>
+              <p>Inside an existing AWS or Azure perimeter, under the organization’s IAM and encryption keys. Self-contained models, with no external API route.</p>
             </article>
           </div>
-          <p class="note">Hardware and software can be supplied together, under one operational agreement. Setup covers directory integration, the initial index, and the first adaptation to your documents.</p>
+          <ul class="cases deployment-points">
+            <li>
+              <span class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="2.8" y="6.8" width="18.4" height="10.4" rx="1.6"/><circle cx="12" cy="12" r="2.3"/><path d="M6.2 9.6v4.8M17.8 9.6v4.8"/></svg>
+              </span>
+              <h3>A cost that stays put</h3>
+              <p>Dedicated capacity keeps cost predictable—no per-token surprises as volume or check frequency grows.</p>
+            </li>
+            <li>
+              <span class="case-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 9.2h14v9.3H5z"/><path d="M9 9.2V7.6a3 3 0 0 1 6 0v1.6"/></svg>
+              </span>
+              <h3>Ownership of the whole stack</h3>
+              <p>Verification scripts, indexes, and audit logs remain the organization’s property—portable and free of vendor lock-in.</p>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -349,7 +364,7 @@
           <div>
             <p class="kicker">06 — Contact</p>
             <h2 id="contact-title">Tell us the shape of the constraint.</h2>
-            <p class="prose follow">Your name, your organization, and a short account of the documents or workflows that cannot go to a cloud model. <span class="notranslate" translate="no">Àlvar</span> reads every message.</p>
+            <p class="prose follow">Your name, your organization, and a short account of the document check or reconciliation that still takes manual effort—or cannot go to a cloud model. <span class="notranslate" translate="no">Àlvar</span> reads every message.</p>
           </div>
           <form class="form" id="contact-form" action="mailto:info@aionium.eu" method="post" enctype="text/plain" data-label-name="Name" data-label-organization="Organization" data-label-role="Role" data-label-role-empty="Not given" data-label-sector="Sector" data-status-before="Opening your email application, addressed to " data-status-after=".">
             <label class="field">
@@ -369,9 +384,10 @@
               <select id="sector" name="sector" required>
                 <option value="" selected disabled>Select a sector</option>
                 <option>Healthcare</option>
-                <option>Legal</option>
+                <option>Legal or compliance</option>
                 <option>Financial services</option>
-                <option>Industry or defense</option>
+                <option>Logistics or supply chain</option>
+                <option>Manufacturing, industry, or defense</option>
                 <option>Public administration</option>
                 <option>Technology or services partner</option>
                 <option>Other</option>
@@ -379,7 +395,7 @@
             </label>
             <label class="field">
               <span>What cannot leave the building</span>
-              <textarea id="message" name="message" required placeholder="The documents, systems, or workflows you need to keep on premises."></textarea>
+              <textarea id="message" name="message" required placeholder="A document check, reconciliation, or rule verification that is still manual—or cannot go to a public cloud."></textarea>
             </label>
             <button class="button button-primary" type="submit"><span>Write to <span class="notranslate" translate="no">Aionium</span></span></button>
             <p class="form-note">This opens your email application, addressed to <a class="mail notranslate" translate="no" href="mailto:info@aionium.eu">info@aionium.eu</a>. The site stores nothing.</p>

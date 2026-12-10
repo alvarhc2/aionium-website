@@ -711,6 +711,14 @@ section[id] {
   margin-top: 22px;
 }
 
+.deployment-points {
+  margin-top: 32px;
+}
+
+.deployment-points li {
+  border-top-color: rgba(28, 20, 34, 0.1);
+}
+
 @media (min-width: 860px) {
   .cases {
     grid-template-columns: 1fr 1fr;
