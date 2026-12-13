@@ -40,10 +40,19 @@
     return path === "/" || path === "/404.html" || path === "/es" || path === "/es/404.html" || path === "/ca" || path === "/ca/404.html";
   }
 
-  function urlFor(lang) {
+  function urlFor(lang, bustCache) {
     var base = lang === "en" ? "/" : "/" + lang + "/";
     if (is404()) base += "404.html";
-    return base + location.search + location.hash;
+    var url = new URL(base, location.origin);
+    if (location.search) {
+      new URLSearchParams(location.search).forEach(function (value, key) {
+        if (key === "_") return;
+        url.searchParams.set(key, value);
+      });
+    }
+    if (bustCache) url.searchParams.set("_", String(Date.now()));
+    url.hash = location.hash || "";
+    return url.pathname + url.search + url.hash;
   }
 
   function remember(lang) {
@@ -55,7 +64,7 @@
   var current = document.documentElement.lang;
   var choice = storedLanguage() || detectedLanguage();
   if (isKnownPage() && supported[current] && choice !== current) {
-    location.replace(urlFor(choice));
+    location.replace(urlFor(choice, true));
   }
 
   document.addEventListener("click", function (event) {
@@ -64,10 +73,8 @@
     if (!link) return;
     var lang = link.getAttribute("hreflang");
     if (!supported[lang]) return;
+    event.preventDefault();
     remember(lang);
-    if (!is404() && location.hash) {
-      event.preventDefault();
-      location.href = urlFor(lang);
-    }
+    location.href = urlFor(lang, true);
   });
 })();
