@@ -41,4 +41,4 @@ If you also use `www`, add a CNAME from `www` to `<github-user>.github.io` and a
 
 ## Contact form
 
-The site is static. The form opens the visitor’s email application with a message addressed to `info@aionium.eu`. Nothing is stored on a server.
+The site is static. The form posts to [Web3Forms](https://web3forms.com), which emails `info@aionium.eu`. The access key in the form is a public client key. In the Web3Forms dashboard, restrict the form to `aionium.eu` so other sites cannot submit to it.

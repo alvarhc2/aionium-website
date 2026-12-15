@@ -1096,6 +1096,24 @@ p.index-num {
   justify-self: start;
 }
 
+.form button:disabled,
+.form button:disabled:hover {
+  opacity: 0.55;
+  cursor: progress;
+}
+
+.form-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+#form-status.is-success {
+  color: var(--green);
+}
+
 .form-note,
 #form-status {
   margin: 0;

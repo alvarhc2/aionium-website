@@ -33,6 +33,33 @@
   if (!form) return;
 
   var status = document.getElementById("form-status");
+  var submitBtn = form.querySelector('button[type="submit"]');
+
+  function label(attr, fallback) {
+    return form.getAttribute(attr) || fallback;
+  }
+
+  function setStatus(kind, node) {
+    if (!status) return;
+    status.className = kind ? "is-" + kind : "";
+    status.replaceChildren(node);
+  }
+
+  function setError() {
+    var address = document.createElement("a");
+    address.className = "mail notranslate";
+    address.translate = false;
+    address.href = "mailto:info@aionium.eu";
+    address.textContent = "info@aionium.eu";
+    var line = document.createDocumentFragment();
+    line.append(
+      document.createTextNode(label("data-status-error-before", "The message could not be sent. Write to ")),
+      address,
+      document.createTextNode(label("data-status-error-after", " instead."))
+    );
+    setStatus("error", line);
+  }
+
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     if (!form.reportValidity()) return;
@@ -41,38 +68,43 @@
     var name = String(data.get("name") || "").trim();
     var organization = String(data.get("organization") || "").trim();
     var role = String(data.get("role") || "").trim();
-    var sector = String(data.get("sector") || "").trim();
-    var message = String(data.get("message") || "").trim();
 
-    var label = function (attr, fallback) {
-      return form.getAttribute(attr) || fallback;
-    };
-    var lines = [
-      label("data-label-name", "Name") + ": " + name,
-      label("data-label-organization", "Organization") + ": " + organization,
-      label("data-label-role", "Role") + ": " + (role || label("data-label-role-empty", "Not given")),
-      label("data-label-sector", "Sector") + ": " + sector,
-      "",
-      message
-    ];
+    data.set("name", name);
+    data.set("email", String(data.get("email") || "").trim());
+    data.set("organization", organization);
+    data.set("sector", String(data.get("sector") || "").trim());
+    data.set("message", String(data.get("message") || "").trim());
+    data.set("from_name", name);
+    data.set("subject", "Aionium — " + organization);
+    if (role) data.set("role", role);
+    else data.delete("role");
 
-    var href =
-      "mailto:info@aionium.eu?subject=" +
-      encodeURIComponent("Aionium — " + organization) +
-      "&body=" +
-      encodeURIComponent(lines.join("\n"));
+    if (submitBtn) submitBtn.disabled = true;
+    setStatus("pending", document.createTextNode(label("data-status-sending", "Sending…")));
 
-    if (status) {
-      var address = document.createElement("span");
-      address.className = "notranslate";
-      address.translate = false;
-      address.textContent = "info@aionium.eu";
-      status.replaceChildren(
-        document.createTextNode(label("data-status-before", "Opening your email application, addressed to ")),
-        address,
-        document.createTextNode(label("data-status-after", "."))
-      );
-    }
-    window.location.href = href;
+    fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { Accept: "application/json" },
+      body: data
+    })
+      .then(function (response) {
+        return response.json().then(function (body) {
+          return response.ok && body && body.success;
+        });
+      })
+      .then(function (ok) {
+        if (!ok) {
+          setError();
+          return;
+        }
+        form.reset();
+        setStatus("success", document.createTextNode(label("data-status-success", "Message sent. We will reply to the address you gave.")));
+      })
+      .catch(function () {
+        setError();
+      })
+      .then(function () {
+        if (submitBtn) submitBtn.disabled = false;
+      });
   });
 })();

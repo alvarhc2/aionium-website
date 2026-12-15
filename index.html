@@ -20,19 +20,19 @@
     <meta property="og:locale:alternate" content="es_ES">
     <meta property="og:locale:alternate" content="ca_ES">
     <meta property="og:url" content="https://aionium.eu/">
-    <meta property="og:image" content="https://aionium.eu/assets/og.jpg?v=8">
+    <meta property="og:image" content="https://aionium.eu/assets/og.jpg?v=10">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Aionium — Intelligence that stays in the room">
     <meta name="twitter:description" content="On-premise enterprise intelligence. Air-gapped. Cited. Yours.">
-    <meta name="twitter:image" content="https://aionium.eu/assets/og.jpg?v=8">
+    <meta name="twitter:image" content="https://aionium.eu/assets/og.jpg?v=10">
     <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="assets/favicon-512.png" type="image/png" sizes="512x512">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="preload" href="fonts/sora-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/styles.css?v=deploy1">
+    <link rel="stylesheet" href="css/styles.css?v=form1">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -223,7 +223,7 @@
                   <span class="flow-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24"><path d="M12 3.5l2.2 4.2 4.6.5-3.4 3.2.9 4.6L12 13.8 7.7 16l.9-4.6L5.2 8.2l4.6-.5z"/></svg>
                   </span>
-                  <span>Specialist</span>
+                  <span>Reasoning engine</span>
                 </div>
                 <div class="flow-knowledge" aria-hidden="true">
                   <span class="flow-knowledge-link"></span>
@@ -242,7 +242,7 @@
                   <span class="flow-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24"><path d="M12 3.5l7 2.2v6.2c0 4.2-2.8 6.8-7 8.1-4.2-1.3-7-3.9-7-8.1V5.7z"/><path d="M8.5 12.1l2.2 2.2 4.8-4.8"/></svg>
                   </span>
-                  <span>Auditor</span>
+                  <span>Verification engine</span>
                 </div>
                 <div class="flow-knowledge" aria-hidden="true">
                   <span class="flow-knowledge-link"></span>
@@ -268,7 +268,7 @@
           <dl class="routes">
             <div>
               <dt>Stage 1 — Guided rule setup</dt>
-              <dd>When configuring a workflow, the auditor inspects sample files and internal tables, drafts exact checks, and explains every rule in plain language for the team to review.</dd>
+              <dd>When configuring a workflow, the verification engine inspects sample files and internal tables, drafts exact checks, and explains every rule in plain language for the team to review.</dd>
             </div>
             <div>
               <dt>Stage 2 — Locked production runs</dt>
@@ -364,12 +364,19 @@
           <div>
             <p class="kicker">06 — Contact</p>
             <h2 id="contact-title">Tell us about the workflow.</h2>
-            <p class="prose follow">Your name, your organization, and a short account of the document check or reconciliation that still takes manual effort—or cannot go to a cloud model.</p>
+            <p class="prose follow">Share your name, email, organization, and a couple of lines on a check or reconciliation that is still manual or can’t go to a cloud model. We’ll review it and, if there’s a fit, set up a short call.</p>
           </div>
-          <form class="form" id="contact-form" action="mailto:info@aionium.eu" method="post" enctype="text/plain" data-label-name="Name" data-label-organization="Organization" data-label-role="Role" data-label-role-empty="Not given" data-label-sector="Sector" data-status-before="Opening your email application, addressed to " data-status-after=".">
+          <form class="form" id="contact-form" action="https://api.web3forms.com/submit" method="post" data-status-sending="Sending…" data-status-success="Message sent. We will reply to the address you gave." data-status-error-before="The message could not be sent. Write to " data-status-error-after=" instead.">
+            <input type="hidden" name="access_key" value="75521008-9d56-4e4d-8232-a79ad49e0582">
+            <input type="hidden" name="subject" value="Aionium contact">
+            <input type="checkbox" class="form-honeypot" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
             <label class="field">
               <span>Name</span>
               <input id="name" name="name" type="text" autocomplete="name" required>
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input id="email" name="email" type="email" autocomplete="email" required>
             </label>
             <label class="field">
               <span>Organization</span>
@@ -395,10 +402,10 @@
             </label>
             <label class="field">
               <span>What cannot leave the building</span>
-              <textarea id="message" name="message" required placeholder="A document check, reconciliation, or rule check that is still manual—or cannot go to a public cloud."></textarea>
+              <textarea id="message" name="message" required placeholder="Just a couple of lines on a check, spreadsheet reconciliation, or rule that takes manual effort or stays off the cloud."></textarea>
             </label>
-            <button class="button button-primary" type="submit"><span>Write to <span class="notranslate" translate="no">Aionium</span></span></button>
-            <p class="form-note">This opens your email application, addressed to <a class="mail notranslate" translate="no" href="mailto:info@aionium.eu">info@aionium.eu</a>. The site stores nothing.</p>
+            <button class="button button-primary" type="submit"><span>Send to <span class="notranslate" translate="no">Aionium</span></span></button>
+            <p class="form-note">This sends the message to <a class="mail notranslate" translate="no" href="mailto:info@aionium.eu">info@aionium.eu</a>.</p>
             <p id="form-status" role="status"></p>
           </form>
         </div>
@@ -422,6 +429,6 @@
         <p class="fine">On-premise enterprise intelligence for regulated organizations in the European Union. EU AI Act, GDPR, and NIS2 are the constraints the appliance is built around.</p>
       </div>
     </footer>
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=form1"></script>
   </body>
 </html>

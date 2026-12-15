@@ -20,19 +20,19 @@
     <meta property="og:locale:alternate" content="es_ES">
     <meta property="og:locale:alternate" content="ca_ES">
     <meta property="og:url" content="https://aionium.eu/es/">
-    <meta property="og:image" content="https://aionium.eu/assets/og.jpg?v=8">
+    <meta property="og:image" content="https://aionium.eu/assets/og.jpg?v=10">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Aionium — Inteligencia que se queda en la organización">
     <meta name="twitter:description" content="Inteligencia empresarial en local. Aislada de la red. Citada. Suya.">
-    <meta name="twitter:image" content="https://aionium.eu/assets/og.jpg?v=8">
+    <meta name="twitter:image" content="https://aionium.eu/assets/og.jpg?v=10">
     <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="../assets/favicon-512.png" type="image/png" sizes="512x512">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     <link rel="preload" href="../fonts/sora-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/styles.css?v=deploy1">
+    <link rel="stylesheet" href="../css/styles.css?v=form1">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -215,7 +215,7 @@
                 <span class="flow-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24"><path d="M4 8h6v8H4zM14 5h6v5h-6zM14 14h6v5h-6zM10 12h4"/></svg>
                 </span>
-                <span>Analizador</span>
+                <span>Motor de extracción</span>
               </div>
               <div class="flow-link" aria-hidden="true"><span class="packet"></span></div>
               <div class="flow-step">
@@ -223,7 +223,7 @@
                   <span class="flow-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24"><path d="M12 3.5l2.2 4.2 4.6.5-3.4 3.2.9 4.6L12 13.8 7.7 16l.9-4.6L5.2 8.2l4.6-.5z"/></svg>
                   </span>
-                  <span>Especialista</span>
+                  <span>Motor de razonamiento</span>
                 </div>
                 <div class="flow-knowledge" aria-hidden="true">
                   <span class="flow-knowledge-link"></span>
@@ -242,7 +242,7 @@
                   <span class="flow-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24"><path d="M12 3.5l7 2.2v6.2c0 4.2-2.8 6.8-7 8.1-4.2-1.3-7-3.9-7-8.1V5.7z"/><path d="M8.5 12.1l2.2 2.2 4.8-4.8"/></svg>
                   </span>
-                  <span>Auditor</span>
+                  <span>Motor de verificación</span>
                 </div>
                 <div class="flow-knowledge" aria-hidden="true">
                   <span class="flow-knowledge-link"></span>
@@ -268,7 +268,7 @@
           <dl class="routes">
             <div>
               <dt>Fase 1 — Configuración guiada de reglas</dt>
-              <dd>Al configurar un flujo de trabajo, el auditor inspecciona archivos de muestra y tablas internas, redacta comprobaciones exactas y explica cada regla en lenguaje claro para que el equipo las revise.</dd>
+              <dd>Al configurar un flujo de trabajo, el motor de verificación inspecciona archivos de muestra y tablas internas, redacta comprobaciones exactas y explica cada regla en lenguaje claro para que el equipo las revise.</dd>
             </div>
             <div>
               <dt>Fase 2 — Ejecuciones de producción bloqueadas</dt>
@@ -363,13 +363,20 @@
         <div class="wrap contact-layout">
           <div>
             <p class="kicker">06 — Contacto</p>
-            <h2 id="contact-title">Cuéntenos el caso.</h2>
-            <p class="prose follow">Su nombre, su organización y un breve relato de la comprobación de documentos o la conciliación que aún exige esfuerzo manual—o que no puede ir a un modelo en la nube.</p>
+            <h2 id="contact-title">Cuéntanos el caso.</h2>
+            <p class="prose follow">Comparte tu nombre, correo, organización y un par de líneas sobre una comprobación o conciliación que aún es manual o no puede ir a un modelo en la nube. Lo revisaremos y, si encaja, concertamos una llamada breve.</p>
           </div>
-          <form class="form" id="contact-form" action="mailto:info@aionium.eu" method="post" enctype="text/plain" data-label-name="Nombre" data-label-organization="Organización" data-label-role="Cargo" data-label-role-empty="No indicado" data-label-sector="Sector" data-status-before="Abriendo su aplicación de correo, dirigida a " data-status-after=".">
+          <form class="form" id="contact-form" action="https://api.web3forms.com/submit" method="post" data-status-sending="Enviando…" data-status-success="Mensaje enviado. Responderemos a la dirección que has indicado." data-status-error-before="No se ha podido enviar el mensaje. Escribe a " data-status-error-after=" en su lugar.">
+            <input type="hidden" name="access_key" value="75521008-9d56-4e4d-8232-a79ad49e0582">
+            <input type="hidden" name="subject" value="Aionium contact">
+            <input type="checkbox" class="form-honeypot" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
             <label class="field">
               <span>Nombre</span>
               <input id="name" name="name" type="text" autocomplete="name" required>
+            </label>
+            <label class="field">
+              <span>Correo electrónico</span>
+              <input id="email" name="email" type="email" autocomplete="email" required>
             </label>
             <label class="field">
               <span>Organización</span>
@@ -382,7 +389,7 @@
             <label class="field">
               <span>Sector</span>
               <select id="sector" name="sector" required>
-                <option value="" selected disabled>Seleccione un sector</option>
+                <option value="" selected disabled>Selecciona un sector</option>
                 <option>Sanidad</option>
                 <option>Jurídico o cumplimiento</option>
                 <option>Servicios financieros</option>
@@ -395,10 +402,10 @@
             </label>
             <label class="field">
               <span>Lo que no puede salir del edificio</span>
-              <textarea id="message" name="message" required placeholder="Una comprobación de documentos, una conciliación o una comprobación de reglas que sigue siendo manual—o que no puede ir a una nube pública."></textarea>
+              <textarea id="message" name="message" required placeholder="Un par de líneas sobre una comprobación, una conciliación de hojas de cálculo o una regla que aún exige esfuerzo manual o se queda fuera de la nube."></textarea>
             </label>
-            <button class="button button-primary" type="submit"><span>Escribir a <span class="notranslate" translate="no">Aionium</span></span></button>
-            <p class="form-note">Esto abre su aplicación de correo, dirigida a <a class="mail notranslate" translate="no" href="mailto:info@aionium.eu">info@aionium.eu</a>. El sitio no almacena nada.</p>
+            <button class="button button-primary" type="submit"><span>Enviar a <span class="notranslate" translate="no">Aionium</span></span></button>
+            <p class="form-note">Esto envía el mensaje a <a class="mail notranslate" translate="no" href="mailto:info@aionium.eu">info@aionium.eu</a>.</p>
             <p id="form-status" role="status"></p>
           </form>
         </div>
@@ -422,6 +429,6 @@
         <p class="fine">Inteligencia empresarial en local para organizaciones reguladas en la Unión Europea. El Reglamento de IA de la UE, el RGPD y NIS2 son las restricciones alrededor de las cuales está construida la plataforma.</p>
       </div>
     </footer>
-    <script src="../js/main.js"></script>
+    <script src="../js/main.js?v=form1"></script>
   </body>
 </html>
