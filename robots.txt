@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aionium.eu/sitemap.xml
+Sitemap: https://aionium.es/sitemap.xml

@@ -2,27 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://aionium.eu/</loc>
+    <loc>https://aionium.es/</loc>
     <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aionium.eu/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://aionium.eu/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://aionium.eu/ca/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aionium.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aionium.es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aionium.es/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://aionium.es/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aionium.es/"/>
   </url>
   <url>
-    <loc>https://aionium.eu/es/</loc>
+    <loc>https://aionium.es/es/</loc>
     <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aionium.eu/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://aionium.eu/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://aionium.eu/ca/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aionium.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aionium.es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aionium.es/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://aionium.es/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aionium.es/"/>
   </url>
   <url>
-    <loc>https://aionium.eu/ca/</loc>
+    <loc>https://aionium.es/ca/</loc>
     <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aionium.eu/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://aionium.eu/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://aionium.eu/ca/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aionium.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aionium.es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://aionium.es/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://aionium.es/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aionium.es/"/>
   </url>
 </urlset>

@@ -49,8 +49,8 @@
     var address = document.createElement("a");
     address.className = "mail notranslate";
     address.translate = false;
-    address.href = "mailto:info@aionium.eu";
-    address.textContent = "info@aionium.eu";
+    address.href = "mailto:info@aionium.es";
+    address.textContent = "info@aionium.es";
     var line = document.createDocumentFragment();
     line.append(
       document.createTextNode(label("data-status-error-before", "The message could not be sent. Write to ")),
